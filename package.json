@@ -1,0 +1,35 @@
+{
+  "name": "meditation-timer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "pnpm build:root && pnpm build:frontend",
+    "build:root": "pnpm install",
+    "build:frontend": "pnpm --filter @app/frontend build",
+    "start": "pnpm start:backend",
+    "start:backend": "pnpm --filter @app/backend start",
+    "dev": "pnpm run dev:backend & pnpm run dev:frontend",
+    "dev:backend": "pnpm --filter @app/backend dev",
+    "dev:frontend": "pnpm --filter @app/frontend dev",
+    "test:domain": "pnpm --filter @app/domain test",
+    "test:frontend": "pnpm --filter @app/frontend test",
+    "test:backend": "pnpm --filter @app/backend test",
+    "test:libraries": "pnpm test:libraries:functions && pnpm test:libraries:state-manager",
+    "test:libraries:functions": "pnpm --filter @softersoftware/functions test",
+    "test:libraries:state-manager": "pnpm --filter @softersoftware/state-manager test",
+    "test": "pnpm test:libraries && pnpm test:domain && pnpm test:backend && pnpm test:frontend",
+    "format": "prettier -w .",
+    "format-check": "prettier --check ."
+  },
+  "packageManager": "pnpm@10.15.1",
+  "devDependencies": {
+    "husky": "^8.0.0",
+    "lint-staged": "^16.1.2",
+    "prettier": "^3.4.2"
+  },
+  "lint-staged": {
+    "**/*.{js,jsx,ts,tsx,json,css,md}": [
+      "prettier --write"
+    ]
+  }
+}

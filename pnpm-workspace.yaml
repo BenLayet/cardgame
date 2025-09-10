@@ -1,0 +1,4 @@
+packages:
+  - modules/libraries/*
+  - modules/domain
+  - modules/frontend

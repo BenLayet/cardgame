@@ -1,0 +1,26 @@
+{
+  "name": "@app/domain",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "pnpm test:unit && pnpm test:behavior",
+    "test:unit": "vitest run",
+    "test:unit:watch": "vitest",
+    "test:behavior": "cucumber-js --fail-fast",
+    "test:behavior:watch": "nodemon --ext js,feature --exec 'cucumber-js --fail-fast'"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.2.0",
+    "chai": "^5.1.2",
+    "nodemon": "^3.1.9",
+    "prettier": "^3.4.2",
+    "vitest": "^3.1.1"
+  },
+  "dependencies": {
+    "@softersoftware/functions": "workspace:^",
+    "@softersoftware/state-manager": "workspace:^",
+    "lodash-es": "^4.17.21",
+    "ow": "^2.0.0"
+  }
+}
