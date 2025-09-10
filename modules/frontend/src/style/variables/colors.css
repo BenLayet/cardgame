@@ -1,5 +1,5 @@
 :root {
-  --bs-primary: #b88600;
+  --bs-primary: #115511;
   --bs-secondary: #333333;
   --bs-secondary-active: #222222;
   --bs-secondary-active-border: #111111;
@@ -20,8 +20,8 @@
 }
 
 [data-bs-theme="dark"] {
-  --bs-body-bg: #111111;
-  --bs-body-color: #eeeeee;
+  --bs-body-bg: #000000;
+  --bs-body-color: #ffffff;
 }
 [data-bs-theme="dark"] .link-primary:hover {
   color: var(--bs-link-hover-color) !important;

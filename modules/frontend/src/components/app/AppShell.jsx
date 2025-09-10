@@ -1,4 +1,3 @@
-/* eslint-disable react/prop-types */
 import "../../config/i18n";
 import AppPage from "./AppPage.jsx";
 import { useEffect, useState } from "react";

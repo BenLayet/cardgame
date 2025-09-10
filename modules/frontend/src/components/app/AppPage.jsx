@@ -1,4 +1,3 @@
-import { Card } from "../card/Card.jsx";
 import React from "react";
 import { Battle } from '../battle/Battle.jsx'
 export default ({ vm }) => {
@@ -7,8 +6,8 @@ export default ({ vm }) => {
   return (
     <>
       <div className="vstack">
-        {page === "HOME" && (
-          <Battle/>
+        {page === "GAME" && (
+          <Battle vm={vm.children.battle}/>
         )}
       </div>
     </>

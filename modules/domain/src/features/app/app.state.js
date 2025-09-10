@@ -1,7 +1,7 @@
 export const APP_INITIAL_STATE = {
-  currentPage: "HOME",
+  currentPage: "GAME",
 };
 
 export const VALID_PAGES = [
-  "HOME",
+  "GAME",
 ];
