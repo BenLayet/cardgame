@@ -6,7 +6,11 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faSpinner } from "@fortawesome/free-solid-svg-icons";
 
 const AppShell = ({ stateManager }) => {
-  const { i18n } = useTranslation();
+  const {t, i18n } = useTranslation();
+  useEffect(() => {
+    const appTitle = t('title');
+    document.title = `${appTitle}`;
+  }, [t, i18n.language]);
   const [vm, setVM] = useState(stateManager.getRootVM());
   useEffect(() => {
     stateManager.addRootVMChangedListener(setVM);
